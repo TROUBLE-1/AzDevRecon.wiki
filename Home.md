@@ -52,3 +52,6 @@ Pipelines YAML
 
 Pipeline Varibales
 ![image](https://github.com/user-attachments/assets/4e75ea15-d2be-4559-9e4b-4d2069be04df)
+
+Project Permissions
+![image](https://github.com/user-attachments/assets/9b5fa3b5-d465-40ec-9c84-c93729fd4aa2)
